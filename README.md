@@ -17,7 +17,7 @@
   </a>
   <img src="https://img.shields.io/badge/Experience-33%2B%20Years-2ea44f?style=for-the-badge" alt="33+ years"/>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-2ea44f?style=for-the-badge" alt="Open to remote work"/> 
-  <img src="https://komarev.com" alt="Profile Views"/>
+  <img src="https://komarev.com" alt="Profile Views"/> 
 </p>
 
 ---
