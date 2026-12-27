@@ -72,7 +72,8 @@ I'm available for **remote freelance, contract, or full-time roles** as a **Seni
 ## 📌 Featured Projects
 
 *Selected projects across payroll, ERP, accounting, and IBM i integrations.*
-
+- 🚀 **[n8n-gemini-lead-classifier](https://github.com/ClayLanzino/n8n-gemini-lead-classifier)** *(Public)* — **Automated lead classification and CRM routing workflow.** Built with n8n and Google Gemini API.
+- 🛠️ **[ibm-i-jde-modernization-portfolio](https://github.com/ClayLanzino/ibm-i-jde-modernization-portfolio)** *(Public)* — **IBM i (AS/400) Free-Format RPGLE & Embedded SQL Pipeline.** Extracts JD Edwards AP invoices to IFS UTF-8 CSV, featuring a Python JSON integration for modern data workflows.
 - 🚀 🖥️ **[ibm-i-jde-modernization-portfolio](https://github.com/ClayLanzino/ibm-i-jde-modernization-portfolio)** *(Public)* — **IBM i (AS/400) Free-Format RPGLE & Embedded SQL Pipeline.** Extracts JD Edwards AP invoices to IFS UTF-8 CSV, featuring a Python JSON integration for modern data workflows.
 - 🖥️ **[IBM-System-i_AS400](https://github.com/ClayLanzino/IBM-System-i_AS400)** *(Public)* — **Python ↔ IBM i (AS/400) Payroll Interface.** Reads employee salaries from '.xls', converts to '.csv', and updates records directly in IBM DB2/400 via ODBC/FTP. Includes a Windows GUI, '.env' management, and MIT License. Built for Windows 10+, Python 3.8, IBM i OS 6.0+.
 - 🛒 **[seo-bot-ohanapuppies](https://github.com/ClayLanzino/seo-bot-ohanapuppies)** *(Private)* — SEO automation system for an international Shopify store. Python, MIT License.
